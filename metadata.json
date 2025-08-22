@@ -1,0 +1,8 @@
+{
+  "name": "Copy of CORNMAN - Strategic HQ",
+  "description": "An AI-powered strategic headquarters for the CORNMAN brand to generate ideas for product development, marketing, operations, and growth.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "prompt": ""
+}
