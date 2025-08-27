@@ -4,8 +4,8 @@ import { Section } from './src/components/Section';
 import { BusinessOS } from './src/components/BusinessOS';
 import { GeneratorCard } from './src/components/GeneratorCard';
 import { ImageGeneratorCard } from './src/components/ImageGeneratorCard';
-import { SystemHandover } from './src/components/SystemHandover';
-import { SystemStatus } from './src/components/SystemStatus';
+import { SystemHandoverAdvanced } from './src/components/SystemHandoverAdvanced';
+import { SystemStatusAdvanced } from './src/components/SystemStatusAdvanced';
 import { useAuth } from './src/contexts/AuthContext';
 import { ProjectCrew } from './src/components/ProjectCrew';
 import { Roadmap } from './src/components/Roadmap';
@@ -285,15 +285,15 @@ function AuthenticatedApp(): React.ReactNode {
 
           <Section
             title="SYSTEM HANDOVER & STATUS"
-            subtitle="Command center integration and monitoring"
+            subtitle="Advanced AI-powered command center integration"
             titleGradient
           >
             <div className="flex flex-col lg:flex-row gap-6 lg:gap-8">
               <div className="flex-grow lg:flex-[2]">
-                <SystemHandover isBotConnected={state.isBotConnected} onConnect={handleConnectBot} />
+                <SystemHandoverAdvanced isBotConnected={state.isBotConnected} onConnect={handleConnectBot} />
               </div>
               <div className="lg:flex-[1]">
-                <SystemStatus
+                <SystemStatusAdvanced
                   isBotConnected={state.isBotConnected}
                   isBriefingLoading={state.isBriefingLoading}
                 />
